@@ -1,15 +1,15 @@
 {
-  "version": "0.1.42",
-  "notes": "Tone Lab AI 0.1.42",
-  "pub_date": "2026-11-24T06:48:19.468Z",
+  "version": "0.1.43",
+  "notes": "Tone Lab AI 0.1.43",
+  "pub_date": "2026-12-11T18:00:32.634Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://raw.githubusercontent.com/oneluiz/tone-forge-releases/main/releases/0.1.42/Tone%20Lab%20AI_0.1.42_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUVlM2VlVoOWpzTVliZ1Q1aHhEb21zYlkrMWhoMVVxV2ViT1ppYS9oREFuOTJoMGovNTJzUmZuMmNLT3FNUDJJamJrU1J6WUYwTlpONUo0eEJSRHRNZHpaVXFhV2hsSWdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NTAyODY2CWZpbGU6VG9uZSBMYWIgQUlfMC4xLjQyX3g2NC1zZXR1cC5leGUKS003bGVHTVZoRE5lTnB4cy9LeGZPYnN4ZmlyR0kxN1FtVU05QmV4ZDBiaUkvMW9mT3ZkS1hKUzN3V01CSmFzeWpQYVBZMXlFK2dlSEdJejUyMk9BQnc9PQo="
+      "url": "https://raw.githubusercontent.com/oneluiz/tone-forge-releases/main/releases/0.1.43/Tone%20Lab%20AI_0.1.43_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUVlM2VlVoOWpzTWY3RDVaREdubi8zMXJYQ2ZQVUtTc1crSkxaUllhOER0WEhNYWhwa3lvc1hodnFPSW1LNElCZlhyYmQ0OWdBYlBRSk1XOXJabURnQVJuUXRmcmF3L0FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDExOTg2CWZpbGU6VG9uZSBMYWIgQUlfMC4xLjQzX3g2NC1zZXR1cC5leGUKVEhLdVdWWTRvVEZibTIvM0Zxa3h1Slo2VjVpUzhaNlVyYlJUbEg1ckNtYUhOUm5kTHFKeXVjeUxnQitqSThmZWJKQU5MQnRLbFBQdlJlempDU21ZQ3c9PQo="
     },
     "darwin-aarch64": {
-      "url": "https://raw.githubusercontent.com/oneluiz/tone-forge-releases/main/releases/0.1.42/Tone%20Lab%20AI.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUVlM2VlVoOWpzTVJCaklmdjhkQ3lOVWx2Slp4M3NxT1BOSVlneDVESXgvbHZuWnY2VS8xcHZEWkdGSzdvNkNqNHF0cUl3OTFPYnVCWDFiSTBrYWxvbkxTQVk4U1NJcEFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NTAyMjEzCWZpbGU6VG9uZSBMYWIgQUkuYXBwLnRhci5negozYU9TbDBMWmJ6R1NXU3NXcHZBb1dYUEdaVDc4YXhvbU5NTWhzT0o0TlJMcG9nRmJVdEZJWDNFWFF5c09aTHdmTTZwQ3hHbS94TWNhMXhQQjI1RStEdz09Cg=="
+      "url": "https://raw.githubusercontent.com/oneluiz/tone-forge-releases/main/releases/0.1.43/Tone%20Lab%20AI.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUVlM2VlVoOWpzTWVFRjlJNWh6WTBZQVc2WFlVRUROSjRqZERhU2xiWDdieTBMT04rUjdjR1VrUTRQemhxSWpjMWdqZGozQ2JuUnM0OGxLYnZvMEhCNytpR2VYYW8xcGdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDExMjk3CWZpbGU6VG9uZSBMYWIgQUkuYXBwLnRhci5negpqRXd3R1NHSENuTXdjN1VPclpOdDZvcTI2UzVJRnFENlJycm9IREhMZSt4Y2t1TzVRTTNWNzZtN01wd3ZCMTA5b3VqZnR2a3ZzWk5oc0d2QWlIb0JEdz09Cg=="
     }
   }
 }
